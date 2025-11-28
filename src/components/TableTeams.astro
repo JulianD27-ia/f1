@@ -1,0 +1,28 @@
+---
+interface Team {
+  id: number;
+  name: string;
+  points: number;
+}
+
+const { teams = [] }: { teams?: Team[] } = Astro.props;
+---
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Equipo</th>
+      <th>Puntos</th>
+    </tr>
+  </thead>
+  <tbody>
+    {teams.map((t, index) => (
+      <tr>
+        <td>{index + 1}</td>
+        <td><a href={`/equipos/${t.id}`}>{t.name}</a></td>
+        <td>{t.points}</td>
+      </tr>
+    ))}
+  </tbody>
+</table>

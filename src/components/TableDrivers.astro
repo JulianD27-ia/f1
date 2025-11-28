@@ -1,0 +1,33 @@
+---
+interface Driver {
+  id: number;
+  name: string;
+  team: string;
+  points: number;
+}
+
+const { drivers = [] }: { drivers?: Driver[] } = Astro.props;
+---
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Piloto</th>
+      <th>Equipo</th>
+      <th>Puntos</th>
+    </tr>
+  </thead>
+  <tbody>
+    {drivers.map((p, index) => (
+      <tr>
+        <td>{index + 1}</td>
+        <td><a href={`/pilotos/${p.id}`}>{p.name}</a></td>
+        <td>{p.team}</td>
+        <td>{p.points}</td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+
+

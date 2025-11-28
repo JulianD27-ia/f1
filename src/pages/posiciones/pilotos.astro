@@ -1,0 +1,10 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import TableDrivers from '../../components/TableDrivers.astro';
+import data from '../../data/drivers.json';
+---
+
+<Layout title="Posiciones de Pilotos">
+  <h1>Posiciones de Pilotos</h1>
+  <TableDrivers drivers={data} />
+</Layout>

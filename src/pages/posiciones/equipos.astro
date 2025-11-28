@@ -1,0 +1,10 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import TableTeams from '../../components/TableTeams.astro';
+import data from '../../data/teams.json';
+---
+
+<Layout title="Posiciones de Equipos">
+  <h1>Posiciones de Equipos</h1>
+  <TableTeams teams={data} />
+</Layout>
