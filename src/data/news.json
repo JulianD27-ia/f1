@@ -2,13 +2,13 @@
   {
     "id": 1,
     "title": "Verstappen arrasa en el GP de Baréin",
-    "image": "https://images.pexels.com/photos/1592384/pexels-photo-1592384.jpeg",
+    "image": "./public/max.jpg",
     "text": "En una carrera impresionante, Max Verstappen logró..."
   },
   {
     "id": 2,
     "title": "Ferrari muestra un rendimiento sólido",
-    "image": "https://images.pexels.com/photos/1149831/pexels-photo-1149831.jpeg",
+    "image": "./public/ferrari.png",
     "text": "El equipo Ferrari demostró un paso adelante..."
   }
 ]
