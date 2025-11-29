@@ -1,0 +1,38 @@
+---
+interface Race {
+  id: number;
+  name: string;
+  date: string;
+  country: string;
+  image: string;
+}
+
+const { race = null }: { race?: Race | null } = Astro.props;
+---
+
+{race && (
+  <a 
+    href={`/carreras/${race.id}`} 
+    class="bg-neutral-900 rounded-lg overflow-hidden shadow-lg hover:shadow-red-600/30 transform hover:-translate-y-1 transition-all duration-300 block"
+  >
+    <img 
+      src={race.image} 
+      alt={race.name} 
+      class="w-full h-40 object-cover"
+    />
+
+    <div class="p-4">
+      <h2 class="text-xl font-bold mb-2 hover:text-red-500 transition">
+        {race.name}
+      </h2>
+      
+      <p class="text-sm text-gray-300">
+        <strong>Fecha:</strong> {race.date}
+      </p>
+
+      <p class="text-sm text-gray-300">
+        <strong>País:</strong> {race.country}
+      </p>
+    </div>
+  </a>
+)}

@@ -1,17 +1,39 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Hero from '../components/Hero.astro';
+import Carousel from '../components/Carousel.astro';
+import TableDrivers from '../components/TableDrivers.astro';
+import TableTeams from '../components/TableTeams.astro';
 import CardNews from '../components/CardNews.astro';
-import dataNews from '../data/news.json';
+
+import drivers from '../data/drivers.json';
+import teams from '../data/teams.json';
+import news from '../data/news.json';
+import CardDriver from '../components/CardDriver.astro';
 ---
 
-<Layout title="Inicio - F1 Info">
+<Layout title="Inicio">
+
   <Hero />
 
-  <h2>Últimas Noticias</h2>
-  <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1rem;">
-    {dataNews.slice(0, 3).map(noticia => (
-      <CardNews noticia={noticia} />
-    ))}
+  <Carousel 
+    images={[
+      "./public/carousell1.jpg",
+      "./public/carousell2.jpeg",
+      "./public/carousell3.jpg",
+    ]}
+  />
+
+  <h2 class="text-3xl font-bold mt-10 mb-4">Posiciones Pilotos</h2>
+  <TableDrivers drivers={drivers} />
+
+  <h2 class="text-3xl font-bold mt-10 mb-4">Posiciones Equipos</h2>
+  <TableTeams teams={teams} />
+
+  <h2 class="text-3xl font-bold mt-10 mb-4">Noticias</h2>
+  <div class="grid md:grid-cols-3 gap-6">
+    {news.map(n => <CardNews noticia={n} />)}
   </div>
+
 </Layout>
+

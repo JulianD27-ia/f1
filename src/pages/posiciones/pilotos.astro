@@ -1,10 +1,16 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import TableDrivers from '../../components/TableDrivers.astro';
-import data from '../../data/drivers.json';
+import drivers from '../../data/drivers.json';
+import CardDriver from '../../components/CardDriver.astro';
 ---
 
-<Layout title="Posiciones de Pilotos">
-  <h1>Posiciones de Pilotos</h1>
-  <TableDrivers drivers={data} />
+<Layout title="Pilotos">
+  <h1 class="text-3xl font-bold mb-6">Pilotos</h1>
+
+  <div class="grid md:grid-cols-3 gap-6">
+    {drivers.map(d => (
+      <CardDriver driver={d} />
+    ))}
+  </div>
 </Layout>
+

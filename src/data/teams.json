@@ -1,5 +1,66 @@
 [
-  { "id": 1, "name": "Red Bull Racing", "points": 860 },
-  { "id": 2, "name": "Ferrari", "points": 700 },
-  { "id": 3, "name": "McLaren", "points": 610 }
+  {
+    "id": 1,
+    "name": "Red Bull Racing",
+    "points": 860,
+    "country": "Austria",
+    "image": "https://media.formula1.com/image/upload/content/dam/fom-website/teams/2024/red-bull",
+    "bio": "Red Bull Racing se ha consolidado como una fuerza dominante en la Fórmula 1 moderna. Con una filosofía agresiva e innovadora, la escudería ha logrado múltiples campeonatos gracias a su ingeniería avanzada y su capacidad para desarrollar coches competitivos durante toda la temporada."
+  },
+  {
+    "id": 2,
+    "name": "Ferrari",
+    "points": 700,
+    "country": "Italia",
+    "image": "https://media.formula1.com/image/upload/content/dam/fom-website/teams/2024/ferrari",
+    "bio": "Ferrari es la escudería más histórica y emblemática de la Fórmula 1. Su legado incluye campeonatos inolvidables, pilotos legendarios y momentos icónicos. La pasión italiana se refleja en su enorme base de fanáticos y en su búsqueda constante de regresar a lo más alto."
+  },
+  {
+    "id": 3,
+    "name": "McLaren",
+    "points": 610,
+    "country": "Reino Unido",
+    "image": "https://media.formula1.com/image/upload/content/dam/fom-website/teams/2024/mclaren",
+    "bio": "McLaren es uno de los equipos más importantes en la historia de la F1, con múltiples campeonatos y pilotos icónicos. En los últimos años ha experimentado un renacimiento, volviendo a luchar por podios y victorias con una estructura sólida y un talento joven sobresaliente."
+  },
+  {
+    "id": 4,
+    "name": "Mercedes",
+    "points": 540,
+    "country": "Alemania",
+    "image": "https://media.formula1.com/image/upload/content/dam/fom-website/teams/2024/mercedes",
+    "bio": "Mercedes dominó por casi una década, estableciendo uno de los ciclos más exitosos de la Fórmula 1. Su ingeniería de precisión alemana y su estructura organizacional impecable la mantienen como un protagonista constante en la lucha por campeonatos."
+  },
+  {
+    "id": 5,
+    "name": "Aston Martin",
+    "points": 310,
+    "country": "Reino Unido",
+    "image": "https://media.formula1.com/image/upload/content/dam/fom-website/teams/2024/aston-martin",
+    "bio": "Aston Martin ha experimentado un crecimiento notable, impulsado por inversiones importantes y la presencia del bicampeón Fernando Alonso. El equipo combina estilo británico con ambición tecnológica, buscando consolidarse como uno de los grandes."
+  },
+  {
+    "id": 6,
+    "name": "Alpine",
+    "points": 220,
+    "country": "Francia",
+    "image": "https://media.formula1.com/image/upload/content/dam/fom-website/teams/2024/alpine",
+    "bio": "Alpine, la escudería francesa, ha demostrado potencial y competitividad, destacándose por su enfoque técnico y por su capacidad para sorprender en circuitos rápidos. Su historia está marcada por pilotos talentosos y momentos memorables."
+  },
+  {
+    "id": 7,
+    "name": "Williams",
+    "points": 80,
+    "country": "Reino Unido",
+    "image": "https://media.formula1.com/image/upload/content/dam/fom-website/teams/2024/williams",
+    "bio": "Williams es uno de los equipos más tradicionales de la F1. Aunque ha pasado por etapas difíciles, su legado incluye campeonatos históricos y una enorme contribución tecnológica al deporte. Continúa luchando por volver a su antiguo esplendor."
+  },
+  {
+    "id": 8,
+    "name": "RB F1 Team (Visa Cash App RB)",
+    "points": 75,
+    "country": "Italia",
+    "image": "https://media.formula1.com/image/upload/content/dam/fom-website/teams/2024/rb",
+    "bio": "RB F1 Team, antes AlphaTauri y Toro Rosso, es el equipo filial de Red Bull. Su propósito es desarrollar jóvenes talentos y aportar innovación constante. Ha logrado victorias sorprendentes y se caracteriza por su capacidad de crecimiento."
+  }
 ]

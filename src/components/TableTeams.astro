@@ -8,21 +8,28 @@ interface Team {
 const { teams = [] }: { teams?: Team[] } = Astro.props;
 ---
 
-<table>
-  <thead>
+<table class="w-full border-separate border-spacing-y-2">
+  <thead class="bg-neutral-900 text-gray-300 rounded-lg">
     <tr>
-      <th>#</th>
-      <th>Equipo</th>
-      <th>Puntos</th>
+      <th class="p-3">#</th>
+      <th class="p-3">Equipo</th>
+      <th class="p-3">Puntos</th>
     </tr>
   </thead>
+
   <tbody>
-    {teams.map((t, index) => (
-      <tr>
-        <td>{index + 1}</td>
-        <td><a href={`/equipos/${t.id}`}>{t.name}</a></td>
-        <td>{t.points}</td>
+    {teams.map((t, i) => (
+      <tr class="bg-neutral-800 hover:bg-neutral-700 transition shadow-md">
+        <td class="p-3">{i + 1}</td>
+
+        <td class="p-3 text-red-500 font-bold">
+          <a href={`/equipos/${t.id}`}>{t.name}</a>
+        </td>
+
+        <td class="p-3 font-bold">{t.points}</td>
       </tr>
     ))}
   </tbody>
 </table>
+
+

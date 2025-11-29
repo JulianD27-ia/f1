@@ -1,0 +1,56 @@
+---
+interface CarouselProps {
+  images: string[];
+}
+
+// TIPADO CORRECTO de las props
+const { images } = Astro.props as CarouselProps;
+---
+
+<div class="relative w-full overflow-hidden rounded-lg shadow-xl">
+
+  <div id="slider" class="flex transition-all duration-700">
+    {images.map((img: string) => (
+      <img src={img} class="w-full h-64 object-cover" />
+    ))}
+  </div>
+
+  <button 
+    id="prev" 
+    class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/60 text-white p-2 rounded-full"
+  >
+    ‹
+  </button>
+
+  <button 
+    id="next" 
+    class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/60 text-white p-2 rounded-full"
+  >
+    ›
+  </button>
+
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const slider = document.getElementById("slider");
+    const next = document.getElementById("next");
+    const prev = document.getElementById("prev");
+
+    if (!slider || !next || !prev) return; // ⛑ evita NULL
+
+    let index = 0;
+
+    next.onclick = () => {
+      index = (index + 1) % slider.children.length;
+      slider.style.transform = `translateX(-${index * 100}%)`;
+    };
+
+    prev.onclick = () => {
+      index = (index - 1 + slider.children.length) % slider.children.length;
+      slider.style.transform = `translateX(-${index * 100}%)`;
+    };
+  });
+</script>
+
+

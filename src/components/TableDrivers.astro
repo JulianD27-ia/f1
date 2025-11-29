@@ -9,22 +9,40 @@ interface Driver {
 const { drivers = [] }: { drivers?: Driver[] } = Astro.props;
 ---
 
-<table>
-  <thead>
+<table class="w-full border-separate border-spacing-y-2">
+  <thead class="bg-neutral-900 text-gray-300 rounded-lg">
     <tr>
-      <th>#</th>
-      <th>Piloto</th>
-      <th>Equipo</th>
-      <th>Puntos</th>
+      <th class="p-3">#</th>
+      <th class="p-3">Nombre</th>
+      <th class="p-3">Equipo</th>
+      <th class="p-3">Puntos</th>
     </tr>
   </thead>
+
   <tbody>
-    {drivers.map((p, index) => (
-      <tr>
-        <td>{index + 1}</td>
-        <td><a href={`/pilotos/${p.id}`}>{p.name}</a></td>
-        <td>{p.team}</td>
-        <td>{p.points}</td>
+    {drivers.map((p,i) => (
+      <tr class="bg-neutral-800 hover:bg-neutral-700 transition shadow-md">
+        <td class="p-3">{i+1}</td>
+        <td class="p-3 text-red-500 font-bold">
+          <a href={`/pilotos/${p.id}`}>{p.name}</a>
+        </td>
+        <td class="p-3">{p.team}</td>
+        <td class="p-3 font-bold">{p.points}</td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+
+
+  <tbody>
+    {drivers.map((p, i) => (
+      <tr class="border-b border-neutral-800 hover:bg-neutral-900">
+        <td class="p-3">{i + 1}</td>
+        <td class="p-3 text-red-500">
+          <a href={`/pilotos/${p.id}`}>{p.name}</a>
+        </td>
+        <td class="p-3">{p.team}</td>
+        <td class="p-3 font-bold">{p.points}</td>
       </tr>
     ))}
   </tbody>

@@ -1,10 +1,15 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import TableTeams from '../../components/TableTeams.astro';
-import data from '../../data/teams.json';
+import teams from '../../data/teams.json';
+import CardTeam from '../../components/CardTeam.astro';
 ---
 
-<Layout title="Posiciones de Equipos">
-  <h1>Posiciones de Equipos</h1>
-  <TableTeams teams={data} />
+<Layout title="Equipos">
+  <h1 class="text-3xl font-bold mb-6">Equipos</h1>
+
+  <div class="grid md:grid-cols-3 gap-6">
+    {teams.map(t => (
+      <CardTeam team={t} />
+    ))}
+  </div>
 </Layout>

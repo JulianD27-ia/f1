@@ -1,0 +1,29 @@
+---
+const { driver } = Astro.props;
+---
+
+<a 
+  href={`/pilotos/${driver.id}`} 
+  class="bg-neutral-900 rounded-lg overflow-hidden shadow-lg hover:shadow-red-600/30 transform hover:-translate-y-1 transition-all duration-300 block"
+>
+  <img 
+    class="w-full h-48 object-cover"
+    src={driver.image}
+    alt={driver.name}
+  />
+
+  <div class="p-4">
+    <h3 class="text-xl font-bold mb-1 hover:text-red-500 transition">
+      {driver.name}
+    </h3>
+
+    <p class="text-gray-300 text-sm">
+      {driver.team}
+    </p>
+
+    <p class="mt-3 font-bold text-red-500">
+      {driver.points} pts
+    </p>
+  </div>
+</a>
+

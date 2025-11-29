@@ -1,4 +1,90 @@
 [
-  { "id": 1, "name": "GP de Baréin", "date": "2025-03-02", "country": "Baréin" },
-  { "id": 2, "name": "GP de Arabia Saudita", "date": "2025-03-09", "country": "Arabia Saudita" }
+  {
+    "id": 1,
+    "name": "Gran Premio de Baréin",
+    "date": "2024-03-02",
+    "country": "Baréin",
+    "circuit": "Sakhir",
+    "length_km": 5.412,
+    "laps": 57,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Bahrain_International_Circuit--Grand_Prix_Layout.svg",
+    "description": "El Gran Premio de Baréin abrió la temporada con una carrera exigente en el desierto. El circuito de Sakhir es conocido por sus largas rectas y fuertes frenadas, lo que genera grandes oportunidades de adelantamiento."
+  },
+  {
+    "id": 2,
+    "name": "Gran Premio de Arabia Saudita",
+    "date": "2024-03-09",
+    "country": "Arabia Saudita",
+    "circuit": "Jeddah Corniche",
+    "length_km": 6.174,
+    "laps": 50,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Jeddah_Street_Circuit_2021.svg",
+    "description": "El circuito urbano de Yeda es el más rápido del mundo. Sus curvas de alta velocidad cerca del mar lo convierten en uno de los eventos más espectaculares de la temporada."
+  },
+  {
+    "id": 3,
+    "name": "Gran Premio de Australia",
+    "date": "2024-03-24",
+    "country": "Australia",
+    "circuit": "Albert Park",
+    "length_km": 5.278,
+    "laps": 58,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Melbourne_Grand_Prix_Circuit.svg",
+    "description": "El icónico circuito de Albert Park combina velocidad con secciones técnicas. La carrera suele ser impredecible, con frecuentes incidentes y estrategias variadas."
+  },
+  {
+    "id": 4,
+    "name": "Gran Premio de Japón",
+    "date": "2024-04-07",
+    "country": "Japón",
+    "circuit": "Suzuka",
+    "length_km": 5.807,
+    "laps": 53,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Circuit_Suzuka.png",
+    "description": "Suzuka es uno de los circuitos más respetados por pilotos e ingenieros. Su forma de ocho y sus curvas de alta velocidad lo hacen un desafío técnico único."
+  },
+  {
+    "id": 5,
+    "name": "Gran Premio de China",
+    "date": "2024-04-21",
+    "country": "China",
+    "circuit": "Shanghai",
+    "length_km": 5.451,
+    "laps": 56,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Shanghai_International_Racing_Circuit_track_map_2019.svg",
+    "description": "El GP de China destaca por su larga recta principal, una de las más extensas del calendario, generando peleas intensas de DRS."
+  },
+  {
+    "id": 6,
+    "name": "Gran Premio de Miami",
+    "date": "2024-05-05",
+    "country": "Estados Unidos",
+    "circuit": "Miami International Autodrome",
+    "length_km": 5.412,
+    "laps": 57,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Miami_International_Autodrome_2022.svg",
+    "description": "Miami combina velocidad y espectáculo. Su trazado moderno, rodeado por el Hard Rock Stadium, ofrece un ambiente único."
+  },
+  {
+    "id": 7,
+    "name": "Gran Premio de Emilia-Romaña",
+    "date": "2024-05-19",
+    "country": "Italia",
+    "circuit": "Imola",
+    "length_km": 4.909,
+    "laps": 63,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Circuit_Imola.png",
+    "description": "Imola es un circuito histórico, famoso por su ritmo rápido y secciones icónicas como Tamburello y Acque Minerali. Es muy exigente para los pilotos."
+  },
+  {
+    "id": 8,
+    "name": "Gran Premio de Mónaco",
+    "date": "2024-05-26",
+    "country": "Mónaco",
+    "circuit": "Monte Carlo",
+    "length_km": 3.337,
+    "laps": 78,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Monte_Carlo_Formula_1_track_map.svg",
+    "description": "Mónaco es el circuito urbano más prestigioso del mundo. Sus calles estrechas y falta de margen de error lo convierten en la carrera más técnica de la temporada."
+  }
 ]

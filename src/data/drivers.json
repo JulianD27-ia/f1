@@ -1,5 +1,82 @@
 [
-  { "id": 1, "name": "Max Verstappen", "team": "Red Bull", "points": 575 },
-  { "id": 2, "name": "Charles Leclerc", "team": "Ferrari", "points": 330 },
-  { "id": 3, "name": "Lando Norris", "team": "McLaren", "points": 285 }
+  {
+    "id": 1,
+    "name": "Max Verstappen",
+    "team": "Red Bull Racing",
+    "points": 575,
+    "number": 1,
+    "country": "Países Bajos",
+    "image": "https://media.formula1.com/image/upload/content/dam/fom-website/drivers/2024Drivers/verstappen",
+    "bio": "Max Verstappen es un piloto neerlandés y tricampeón mundial de Fórmula 1. Es reconocido por su estilo agresivo, su capacidad para competir al límite y su consistencia extraordinaria. Desde muy joven destacó en karting y debutó en F1 con solo 17 años. Con Red Bull Racing, se convirtió en uno de los pilotos más dominantes de la historia, logrando múltiples récords de victorias y puntos en una sola temporada."
+  },
+  {
+    "id": 2,
+    "name": "Charles Leclerc",
+    "team": "Ferrari",
+    "points": 330,
+    "number": 16,
+    "country": "Mónaco",
+    "image": "https://media.formula1.com/image/upload/content/dam/fom-website/drivers/2024Drivers/leclerc",
+    "bio": "Charles Leclerc es un piloto monegasco que rápidamente se consolidó como uno de los más talentosos de su generación. Conocido por su velocidad en clasificación y su capacidad para extraer el máximo del coche, se convirtió en la cara del resurgimiento de Ferrari. Su historia personal está marcada por desafíos y pérdidas, lo que lo ha convertido en un competidor fuerte, disciplinado y admirado."
+  },
+  {
+    "id": 3,
+    "name": "Lando Norris",
+    "team": "McLaren",
+    "points": 285,
+    "number": 4,
+    "country": "Reino Unido",
+    "image": "https://media.formula1.com/image/upload/content/dam/fom-website/drivers/2024Drivers/norris",
+    "bio": "Lando Norris es un piloto británico que ha ganado popularidad por su carisma, humildad y talento natural al volante. Debutó joven con McLaren y rápidamente se convirtió en uno de los pilotos más consistentes de la parrilla. Conocido por su habilidad en condiciones cambiantes y su excelente control del coche, ha sido clave en el renacimiento competitivo de McLaren."
+  },
+  {
+    "id": 4,
+    "name": "Lewis Hamilton",
+    "team": "Mercedes",
+    "points": 250,
+    "number": 44,
+    "country": "Reino Unido",
+    "image": "https://media.formula1.com/image/upload/content/dam/fom-website/drivers/2024Drivers/hamilton",
+    "bio": "Sir Lewis Hamilton es uno de los pilotos más exitosos de la historia de la Fórmula 1, con múltiples campeonatos mundiales. Conocido por su estilo suave, precisión extrema y su habilidad en lluvia, es también una figura influyente fuera de la pista. Ha luchado por la diversidad en el deporte y se ha convertido en un ícono global del automovilismo."
+  },
+  {
+    "id": 5,
+    "name": "Carlos Sainz",
+    "team": "Ferrari",
+    "points": 240,
+    "number": 55,
+    "country": "España",
+    "image": "https://media.formula1.com/image/upload/content/dam/fom-website/drivers/2024Drivers/sainz",
+    "bio": "Carlos Sainz, hijo del bicampeón mundial de rally, ha demostrado ser un piloto metódico, inteligente y extremadamente competitivo. Su capacidad de adaptación y consistencia lo han convertido en una pieza clave dentro de Ferrari, siendo capaz de soportar presión y derrotar a compañeros muy rápidos en igualdad de condiciones."
+  },
+  {
+    "id": 6,
+    "name": "George Russell",
+    "team": "Mercedes",
+    "points": 205,
+    "number": 63,
+    "country": "Reino Unido",
+    "image": "https://media.formula1.com/image/upload/content/dam/fom-website/drivers/2024Drivers/russell",
+    "bio": "George Russell es un piloto muy técnico y analítico, conocido por su capacidad para maximizar coches poco competitivos, como lo hizo en Williams. Su consistencia, madurez y talento lo llevaron a Mercedes, donde se ha consolidado como un referente del futuro de la escudería."
+  },
+  {
+    "id": 7,
+    "name": "Sergio Pérez",
+    "team": "Red Bull Racing",
+    "points": 190,
+    "number": 11,
+    "country": "México",
+    "image": "https://media.formula1.com/image/upload/content/dam/fom-website/drivers/2024Drivers/perez",
+    "bio": "Sergio 'Checo' Pérez es uno de los pilotos más experimentados de la parrilla. Reconocido por su excelente gestión de neumáticos y su capacidad para remontar en carrera, se convirtió en una pieza fundamental del éxito reciente de Red Bull, obteniendo victorias clave y contribuyendo al campeonato de constructores."
+  },
+  {
+    "id": 8,
+    "name": "Fernando Alonso",
+    "team": "Aston Martin",
+    "points": 180,
+    "number": 14,
+    "country": "España",
+    "image": "https://media.formula1.com/image/upload/content/dam/fom-website/drivers/2024Drivers/alonso",
+    "bio": "Fernando Alonso es un piloto legendario, bicampeón del mundo y considerado uno de los más completos y talentosos de la historia. Su inteligencia en carrera, capacidad estratégica y habilidad para superar las limitaciones del coche lo han convertido en un ícono eterno del deporte."
+  }
 ]

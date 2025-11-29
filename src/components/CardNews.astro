@@ -1,0 +1,19 @@
+---
+const { noticia } = Astro.props;
+---
+
+<a 
+  href={`/noticias/${noticia.id}`} 
+  class="bg-neutral-900 rounded-lg overflow-hidden shadow-lg hover:shadow-red-600/30 transform hover:-translate-y-1 transition-all duration-300"
+>
+  <img 
+    class="w-full h-48 object-cover"
+    src={noticia.image}
+  />
+
+  <div class="p-4">
+    <h3 class="text-xl font-bold mb-2 hover:text-red-500 transition">{noticia.title}</h3>
+    <p class="text-gray-400 text-sm">{noticia.text.substring(0, 120)}...</p>
+  </div>
+</a>
+
